@@ -7,6 +7,10 @@ app = Flask(__name__)
 def home():
     """Display the CloudTrio project home page."""
     return render_template("index.html")
+@app.route("/team")
+def team():
+    """Display the CloudTrio team members and Scrum roles."""
+    return render_template("team.html")
 
 
 if __name__ == "__main__":
