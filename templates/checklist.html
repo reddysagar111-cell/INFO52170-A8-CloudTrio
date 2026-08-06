@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block title %}Checklist | CloudTrio{% endblock %}
+
+{% block content %}
+<link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='checklist.css') }}"
+>
+
+<section class="hero">
+    <p class="eyebrow">Migration Planning</p>
+    <h2>Cloud Migration Readiness Checklist</h2>
+    <p>
+        Complete each activity to measure the project’s readiness
+        for cloud deployment.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Readiness Activities</h2>
+
+    <div class="checklist">
+        <label>
+            <input type="checkbox" class="checklist-item">
+            Application requirements have been documented.
+        </label>
+
+        <label>
+            <input type="checkbox" class="checklist-item">
+            Source code is stored in a GitHub repository.
+        </label>
+
+        <label>
+            <input type="checkbox" class="checklist-item">
+            Automated tests have been prepared.
+        </label>
+
+        <label>
+            <input type="checkbox" class="checklist-item">
+            The application has been containerized with Docker.
+        </label>
+
+        <label>
+            <input type="checkbox" class="checklist-item">
+            AWS networking and security rules have been reviewed.
+        </label>
+
+        <label>
+            <input type="checkbox" class="checklist-item">
+            A deployment and rollback plan is available.
+        </label>
+    </div>
+
+    <div class="progress-section">
+        <h3>Readiness Progress</h3>
+        <p id="progress-text">0 of 6 activities completed — 0%</p>
+        <progress id="progress-bar" value="0" max="6"></progress>
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='checklist.js') }}"></script>
+{% endblock %}
