@@ -88,3 +88,54 @@ nav a {
     text-align: center;
     background-color: #12355b;
 }
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+
+    .site-header {
+        padding: 18px 0;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        margin: 20px 0;
+        padding: 24px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card,
+    .technology-section {
+        padding: 18px;
+    }
+
+    .button {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 15px;
+    }
+
+    .site-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+
+    .site-footer {
+        font-size: 0.9rem;
+    }
+}
