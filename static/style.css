@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #1f2937;
+    background-color: #f4f7fb;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.site-header {
+    padding: 24px 0;
+    color: #ffffff;
+    background-color: #12355b;
+}
+
+.site-header h1 {
+    margin: 0;
+}
+
+.site-header p {
+    margin: 4px 0 16px;
+}
+
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero {
+    margin: 32px 0;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+.eyebrow {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 18px;
+    color: #ffffff;
+    background-color: #1f6feb;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card,
+.technology-section {
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+.technology-section {
+    margin: 32px 0;
+}
+
+.technology-list {
+    padding-left: 20px;
+}
+
+.site-footer {
+    margin-top: 40px;
+    padding: 20px 0;
+    color: #ffffff;
+    text-align: center;
+    background-color: #12355b;
+}
