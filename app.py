@@ -11,6 +11,10 @@ def home():
 def team():
     """Display the CloudTrio team members and Scrum roles."""
     return render_template("team.html")
+@app.route("/checklist")
+def checklist():
+    """Display the cloud migration readiness checklist."""
+    return render_template("checklist.html")
 
 
 if __name__ == "__main__":

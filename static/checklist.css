@@ -1,0 +1,27 @@
+.checklist {
+    display: grid;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.checklist label {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 14px;
+    background-color: #f4f7fb;
+    border-radius: 6px;
+}
+
+.checklist input {
+    margin-top: 6px;
+}
+
+.progress-section {
+    margin-top: 24px;
+}
+
+progress {
+    width: 100%;
+    height: 24px;
+}
