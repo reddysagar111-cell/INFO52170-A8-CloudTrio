@@ -36,4 +36,4 @@ jobs:
         run: python -m flake8 app.py tests --max-line-length=88
 
       - name: Run automated tests
-        run: python -m pytest tests/test_missing.py -v
+        run: python -m pytest tests/test_app.py -v
