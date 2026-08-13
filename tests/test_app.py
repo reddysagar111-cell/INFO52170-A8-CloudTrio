@@ -44,3 +44,13 @@ def test_unknown_page_returns_404(client):
     response = client.get("/page-that-does-not-exist")
 
     assert response.status_code == 404
+
+
+def test_health_endpoint(client):
+    """Confirm that the health endpoint reports a healthy service."""
+    response = client.get("/health")
+    data = response.get_json()
+
+    assert response.status_code == 200
+    assert data["status"] == "healthy"
+    assert data["service"] == "CloudTrio"
