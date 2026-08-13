@@ -21,5 +21,14 @@ def checklist():
     return render_template("checklist.html")
 
 
+@app.route("/health")
+def health():
+    """Return the application's health status."""
+    return {
+        "status": "healthy",
+        "service": "CloudTrio",
+    }, 200
+
+
 if __name__ == "__main__":
     app.run(debug=True)
