@@ -106,6 +106,14 @@ Completed functionality included:
 - GitHub Actions continuous integration workflow.
 - Successful CI execution after correcting linting and test-path issues.
 
+### Incomplete Work
+
+No Sprint 1 user stories remained incomplete at the end of the sprint.
+
+### Demo Feedback
+
+The integrated Home, Team, Checklist, responsive interface, automated tests, and CI workflow operated as expected. The team agreed to proceed to deployment preparation in Sprint 2.
+
 The Sprint 1 goal was achieved. The core application was functional, tested, integrated through Git feature branches, and validated through automated CI.
 
 ---
@@ -221,6 +229,14 @@ Completed functionality included:
 - Security group configured with SSH TCP 22 restricted to the administrator and HTTP TCP 80 for public application access.
 - Dockerized CloudTrio application deployed on EC2.
 - Application successfully accessed through the EC2 public IPv4 address.
+
+### Incomplete Work
+
+No Sprint 2 user stories remained incomplete at the end of the sprint.
+
+### Demo Feedback
+
+The health endpoint, Docker container, and AWS-hosted application were successfully demonstrated. The application was accessible through the EC2 public IPv4 address and the team accepted the deployment as complete.
 
 The Sprint 2 goal was achieved and the complete CloudTrio application was successfully containerized and deployed to AWS.
 
